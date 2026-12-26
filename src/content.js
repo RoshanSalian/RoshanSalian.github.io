@@ -12,6 +12,17 @@ export const profile = {
   resume: '/Roshan-Salian-Resume.pdf',
 }
 
+// Logos are in public/tech, from devicon (MIT licence)
+export const tech = [
+  { name: 'Python', logo: 'python.svg' },
+  { name: 'C++', logo: 'cplusplus.svg' },
+  { name: 'Flask', logo: 'flask.svg' },
+  { name: 'MySQL', logo: 'mysql.svg' },
+  { name: 'MongoDB', logo: 'mongodb.svg' },
+  { name: 'Docker', logo: 'docker.svg' },
+  { name: 'Linux', logo: 'linux.png' },
+]
+
 export const experience = [
   {
     company: 'Nutanix',
@@ -43,19 +54,6 @@ export const projects = [
       'The Eifel retransmission timeout algorithm, implemented on the NS-3 network simulator. It improved retransmission responsiveness over baseline TCP Lite under simulated packet drops.',
     tech: ['C++', 'NS-3'],
   },
-]
-
-export const tech = [
-  'Python',
-  'C++',
-  'REST APIs',
-  'Microservices',
-  'Distributed systems',
-  'Flask',
-  'MySQL',
-  'MongoDB',
-  'Docker',
-  'Linux',
 ]
 
 export const contacts = [

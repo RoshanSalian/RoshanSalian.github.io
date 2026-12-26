@@ -11,9 +11,9 @@ const App = () => (
     <Nav />
     <main className="mx-auto max-w-2xl px-5">
       <Hero />
+      <Skills />
       <Experience />
       <Projects />
-      <Skills />
       <Contact />
     </main>
     <Footer />

@@ -1,4 +1,4 @@
-const links = ['Experience', 'Projects', 'Skills', 'Contact']
+const links = ['Skills', 'Experience', 'Projects', 'Contact']
 
 const Nav = () => (
   <header className="sticky top-0 z-10 border-b border-slate-200 bg-white">

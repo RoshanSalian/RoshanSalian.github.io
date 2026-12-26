@@ -14,6 +14,10 @@ The page reads `src/content.js`, so update that file when you change this one.
 - Resume: public/Roshan-Salian-Resume.pdf
 - GitHub: https://github.com/RoshanSalian
 
+## Tech stack
+
+- Logos: Python, C++, Flask, MySQL, MongoDB, Docker, Linux
+
 ## Experience
 
 ### Nutanix, Member of Technical Staff 3, Disaster Recovery (Jan 2024 - Present)
@@ -38,11 +42,6 @@ The page reads `src/content.js`, so update that file when you change this one.
   under simulated packet drops.
 - Tech: C++, NS-3
 - Source: none yet
-
-## Tech stack
-
-- Python, C++, REST APIs, Microservices, Distributed systems, Flask, MySQL,
-  MongoDB, Docker, Linux
 
 ## Contact
 
