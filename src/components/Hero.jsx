@@ -6,7 +6,7 @@ const button = 'inline-flex min-h-11 items-center justify-center rounded-md px-5
 const Hero = () => (
   <section className="pt-12 sm:pt-20">
     <div className="flex items-center gap-4">
-      <img src="/avatar.png" alt="" width="72" height="72" className="rounded-xl" />
+      <img src="/avatar.jpg" alt="" width="72" height="72" className="rounded-xl border border-slate-200" />
       <div>
         <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
           {profile.name}
