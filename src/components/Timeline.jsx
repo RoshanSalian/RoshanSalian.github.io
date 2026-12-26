@@ -1,14 +1,13 @@
-import { experience } from '../content'
 import Section from './Section'
 
-const Experience = () => (
-  <Section title="Experience">
+const Timeline = ({ title, items }) => (
+  <Section title={title}>
     <ol className="space-y-10 border-l border-slate-200">
-      {experience.map(({ company, role, dates, points }) => (
-        <li key={company} className="relative pl-6">
+      {items.map(({ org, role, dates, points }) => (
+        <li key={org} className="relative pl-6">
           <span aria-hidden="true" className="absolute -left-[5px] top-2 h-2.5 w-2.5 rounded-full bg-blue-700" />
           <div className="sm:flex sm:items-baseline sm:justify-between sm:gap-4">
-            <h3 className="font-semibold text-slate-900">{company}</h3>
+            <h3 className="font-semibold text-slate-900">{org}</h3>
             <p className="text-sm text-slate-600">{dates}</p>
           </div>
           <p className="text-slate-700">{role}</p>
@@ -23,4 +22,4 @@ const Experience = () => (
   </Section>
 )
 
-export default Experience
+export default Timeline

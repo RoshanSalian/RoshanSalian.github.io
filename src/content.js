@@ -29,7 +29,7 @@ export const tech = [
 
 export const experience = [
   {
-    company: 'Nutanix',
+    org: 'Nutanix',
     role: 'Member of Technical Staff 3, Disaster Recovery',
     dates: 'Jan 2024 – Present',
     points: [
@@ -40,7 +40,7 @@ export const experience = [
     ],
   },
   {
-    company: 'Dell Technologies',
+    org: 'Dell Technologies',
     role: 'Software Engineer 2',
     dates: 'Aug 2021 – Jan 2024',
     points: [
@@ -48,6 +48,21 @@ export const experience = [
       'Automated custom OS image creation with Ansible and Docker, cutting manual build time by 50%+.',
       'Debugged and resolved hypervisor and interoperability defects raised by internal teams, ODMs and customers.',
     ],
+  },
+]
+
+export const education = [
+  {
+    org: 'National Institute of Technology Karnataka (NITK)',
+    role: 'M.Tech in Computer Science and Engineering',
+    dates: '2019 – 2021',
+    points: ['CGPA: 9.11 / 10'],
+  },
+  {
+    org: 'Mumbai University',
+    role: 'B.E. in Computer Science and Engineering',
+    dates: '2015 – 2019',
+    points: ['CGPA: 8.87 / 10'],
   },
 ]
 
