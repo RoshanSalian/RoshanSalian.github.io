@@ -1,7 +1,7 @@
 # Portfolio content
 
 Everything on the page comes from this file. The facts come from the resume
-(December 2026) and the `3d` branch.
+(December 2026).
 The page reads `src/content.js`, so update that file when you change this one.
 
 ## Hero
@@ -9,9 +9,8 @@ The page reads `src/content.js`, so update that file when you change this one.
 - Name: Roshan Salian
 - Role: Member of Technical Staff 3 at Nutanix
 - Location: Bengaluru, India
-- Bio: I build Python test automation for disaster recovery at Nutanix, and
-  full-stack projects with React and Next.js outside work. M.Tech in Computer
-  Science from NITK Surathkal (2021).
+- Bio: Software engineer focused on backend and distributed systems. At Nutanix,
+  I build Python tooling for disaster recovery services. M.Tech in CSE, NITK.
 - Resume: public/Roshan-Salian-Resume.pdf
 - GitHub: https://github.com/RoshanSalian
 
@@ -19,10 +18,10 @@ The page reads `src/content.js`, so update that file when you change this one.
 
 ### Nutanix, Member of Technical Staff 3, Disaster Recovery (Jan 2024 - Present)
 
-- Built and maintain a Python automation suite of 50+ integration scenarios for the Disaster Recovery API migration from v3 to v4.
-- Resolved a regression that had been stuck at a 0% pass rate for 2 years.
-- Built a Python tool that automates bug reproduction, from multi-node setup to capturing diagnostic logs.
-- Designed integration and fault-injection harnesses to validate distributed services during an architecture migration.
+- Built a Python tool that automates bug reproduction, from multi-node setup to log capture.
+- Built fault-injection harnesses to check distributed services during an architecture migration.
+- Fixed a regression that had been stuck at a 0% pass rate for 2 years.
+- Wrote 50+ Python integration scenarios for the Disaster Recovery API migration from v3 to v4.
 
 ### Dell Technologies, Software Engineer 2 (Aug 2021 - Jan 2024)
 
@@ -31,13 +30,6 @@ The page reads `src/content.js`, so update that file when you change this one.
 - Debugged and resolved hypervisor and interoperability defects raised by internal teams, ODMs and customers.
 
 ## Projects
-
-### 3D Portfolio
-
-- An interactive version of this site, with a 3D desk scene, an animated avatar
-  and a globe that spins to Mumbai.
-- Tech: React, Three.js, Tailwind CSS
-- Source: https://github.com/RoshanSalian/RoshanSalian.github.io/tree/3d
 
 ### Eifel Retransmission Timer
 
@@ -49,10 +41,8 @@ The page reads `src/content.js`, so update that file when you change this one.
 
 ## Tech stack
 
-- With logos: Python, C++, JavaScript, TypeScript, Shell, Node.js, Flask, React,
-  Next.js, MySQL, MongoDB, Docker, Ansible, Linux, vSphere, Git
-- Also: REST APIs, Microservices, Distributed systems, Fault injection,
-  Root-cause debugging, Integration automation
+- Python, C++, REST APIs, Microservices, Distributed systems, Flask, MySQL,
+  MongoDB, Docker, Linux
 
 ## Contact
 
@@ -60,8 +50,3 @@ The page reads `src/content.js`, so update that file when you change this one.
 - LinkedIn: https://www.linkedin.com/in/roshanrameshsalian
 - GitHub: https://github.com/RoshanSalian
 - X: https://x.com/roshansalian97
-
-## Footer
-
-- Quote: "Program testing can be used to show the presence of bugs, but never to
-  show their absence!" (Edsger W. Dijkstra)
