@@ -75,7 +75,7 @@ export const projects = [
   },
   {
     name: 'Image Deblurring with a GAN',
-    description:
+    summary:
       'Built a generative adversarial network in Google Colab, based on the DeblurGAN approach, to restore sharp images from motion blurred inputs.',
     tech: ['Python', 'TensorFlow'],
   },
