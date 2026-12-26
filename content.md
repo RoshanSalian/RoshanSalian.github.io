@@ -34,16 +34,6 @@ The page reads `src/content.js`, so update that file when you change this one.
 - Automated custom OS image creation with Ansible and Docker, cutting manual build time by 50%+.
 - Debugged and resolved hypervisor and interoperability defects raised by internal teams, ODMs and customers.
 
-## Education
-
-### National Institute of Technology Karnataka (NITK), M.Tech in Computer Science and Engineering (2019 - 2021)
-
-- CGPA: 9.11 / 10
-
-### Mumbai University, B.E. in Computer Science and Engineering (2015 - 2019)
-
-- CGPA: 8.87 / 10
-
 ## Projects
 
 ### Eifel Retransmission Timer
@@ -53,6 +43,16 @@ The page reads `src/content.js`, so update that file when you change this one.
   under simulated packet drops.
 - Tech: C++, NS-3
 - Source: none yet
+
+## Education
+
+### National Institute of Technology Karnataka (NITK), M.Tech in Computer Science and Engineering (2019 - 2021)
+
+- CGPA: 9.11 / 10
+
+### Mumbai University, B.E. in Computer Science and Engineering (2015 - 2019)
+
+- CGPA: 8.87 / 10
 
 ## Contact
 

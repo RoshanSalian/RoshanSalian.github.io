@@ -14,8 +14,8 @@ const App = () => (
       <Hero />
       <Skills />
       <Timeline title="Experience" items={experience} />
-      <Timeline title="Education" items={education} />
       <Projects />
+      <Timeline title="Education" items={education} />
       <Contact />
     </main>
     <Footer />
