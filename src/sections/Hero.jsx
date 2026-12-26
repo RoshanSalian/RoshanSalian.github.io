@@ -8,6 +8,7 @@ import { calculateSizes } from '../constants';
 import Target from '../components/Target.jsx';
 import ReactLogo from '../components/ReactLogo.jsx';
 import PythonLogo from '../components/PythonLogo.jsx';
+import ClaudeLogo from '../components/ClaudeLogo.jsx';
 import HeroCamera from '../components/HeroCamera.jsx';
 import Button from '../components/Button.jsx';
 
@@ -38,6 +39,7 @@ const Hero = () => {
                         <Target position={sizes.targetPosition} />
                         <ReactLogo position={sizes.reactLogoPosition}/>
                         <PythonLogo position={sizes.ringPosition}/>
+                        <ClaudeLogo position={sizes.cubePosition}/>
                     </group>
                     <ambientLight intensity={1} /> 
                     <directionalLight position={[10, 12, 10]} intensity={2.5} /> 
