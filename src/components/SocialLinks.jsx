@@ -1,14 +1,11 @@
-import { FaGithub, FaLinkedinIn, FaXTwitter } from 'react-icons/fa6'
-import { FiMail } from 'react-icons/fi'
 import { contacts } from '../content'
+import { contactIcons } from './icons'
 import Tooltip from './Tooltip'
-
-const icons = { GitHub: FaGithub, LinkedIn: FaLinkedinIn, X: FaXTwitter, Email: FiMail }
 
 const SocialLinks = () => (
   <ul className="-ml-3 flex">
     {contacts.map(({ label, href }) => {
-      const Icon = icons[label]
+      const Icon = contactIcons[label]
       return (
         <li key={label}>
           <a
