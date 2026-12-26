@@ -73,6 +73,12 @@ export const projects = [
       'The Eifel retransmission timeout algorithm, implemented on the NS-3 network simulator. It improved retransmission responsiveness over baseline TCP Lite under simulated packet drops.',
     tech: ['C++', 'NS-3'],
   },
+  {
+    name: 'Image Deblurring with a GAN',
+    description:
+      'Built a generative adversarial network in Google Colab, based on the DeblurGAN approach, to restore sharp images from motion blurred inputs.',
+    tech: ['Python', 'TensorFlow'],
+  },
 ]
 
 export const contacts = [

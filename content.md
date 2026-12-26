@@ -44,6 +44,13 @@ The page reads `src/content.js`, so update that file when you change this one.
 - Tech: C++, NS-3
 - Source: none yet
 
+### Image Deblurring with a GAN
+
+- Built a generative adversarial network in Google Colab, based on the DeblurGAN
+  approach, to restore sharp images from motion blurred inputs.
+- Tech: Python, TensorFlow
+- Source: none yet
+
 ## Education
 
 ### National Institute of Technology Karnataka (NITK), M.Tech in Computer Science and Engineering (2019 - 2021)
