@@ -1,39 +1,37 @@
-// Mirrors content.md. A `todo` value is shown on the page as a visible TODO.
+// Mirrors content.md.
 
 const github = 'https://github.com/RoshanSalian'
-const repo = `${github}/RoshanSalian.github.io`
 
 export const profile = {
   name: 'Roshan Salian',
-  role: 'Member of Technical Staff at Nutanix',
-  location: 'Bangalore, India',
-  bio: 'I build test automation frameworks in Python at work, and full-stack projects with React and Next.js outside it. M.Tech from NITK Surathkal (2021) and B.E. from Mumbai University (2019).',
+  role: 'Member of Technical Staff 3 at Nutanix',
+  location: 'Bengaluru, India',
+  bio: 'I build Python test automation for disaster recovery at Nutanix, and full-stack projects with React and Next.js outside work. M.Tech in Computer Science from NITK Surathkal (2021).',
   github,
-  // Put the PDF in public/ and set this to '/resume.pdf'
-  resume: null,
+  resume: '/Roshan-Salian-Resume.pdf',
 }
 
 export const experience = [
   {
     company: 'Nutanix',
-    role: 'Member of Technical Staff',
-    dates: '2024 – Present',
+    role: 'Member of Technical Staff 3, Disaster Recovery',
+    dates: 'Jan 2024 – Present',
     points: [
-      'Develop and maintain automation frameworks for API testing on the data recovery team.',
-      'Test the data recovery product and help resolve bugs raised by internal teams.',
+      'Built and maintain a Python automation suite of 50+ integration scenarios for the Disaster Recovery API migration from v3 to v4.',
+      'Resolved a regression that had been stuck at a 0% pass rate for 2 years.',
+      'Built a Python tool that automates bug reproduction, from multi-node setup to capturing diagnostic logs.',
+      'Designed integration and fault-injection harnesses to validate distributed services during an architecture migration.',
     ],
-    todo: 'add one measurable result',
   },
   {
     company: 'Dell Technologies',
-    role: 'Software Engineer',
-    dates: '2021 – 2024',
+    role: 'Software Engineer 2',
+    dates: 'Aug 2021 – Jan 2024',
     points: [
-      'Developed and maintained the test framework that verifies VMware ESXi features on Dell servers.',
-      'Built internal tools for creating custom ISOs.',
-      'Investigated and resolved ODM and customer issues.',
+      'Built a Python automation framework that validates VMware vSphere Hypervisor configurations on Dell servers.',
+      'Automated custom OS image creation with Ansible and Docker, cutting manual build time by 50%+.',
+      'Debugged and resolved hypervisor and interoperability defects raised by internal teams, ODMs and customers.',
     ],
-    todo: 'add one measurable result',
   },
 ]
 
@@ -43,28 +41,37 @@ export const projects = [
     summary:
       'An interactive version of this site, with a 3D desk scene, an animated avatar and a globe that spins to Mumbai.',
     tech: ['React', 'Three.js', 'Tailwind CSS'],
-    source: `${repo}/tree/3d`,
+    source: `${github}/RoshanSalian.github.io/tree/3d`,
   },
   {
-    name: 'Hangman',
+    name: 'Eifel Retransmission Timer',
     summary:
-      'A keyboard-controlled word guessing game with an SVG figure, written without a framework.',
-    tech: ['JavaScript', 'HTML', 'CSS'],
-    source: `${repo}/tree/v1/hangman`,
+      'The Eifel retransmission timeout algorithm, implemented on the NS-3 network simulator. It improved retransmission responsiveness over baseline TCP Lite under simulated packet drops.',
+    tech: ['C++', 'NS-3'],
   },
 ]
 
 export const skills = [
-  { group: 'Languages', items: ['Python', 'JavaScript', 'TypeScript', 'C++'] },
-  { group: 'Web', items: ['React', 'Next.js', 'Tailwind CSS', 'Three.js', 'HTML', 'CSS'] },
-  { group: 'Testing', items: ['API testing', 'Test automation frameworks', 'VMware ESXi'] },
+  { group: 'Languages', items: ['Python', 'C++', 'JavaScript', 'TypeScript', 'Shell scripting'] },
+  {
+    group: 'Backend and web',
+    items: ['REST APIs', 'Microservices', 'Node.js', 'Flask', 'React', 'Next.js'],
+  },
+  {
+    group: 'Data and infra',
+    items: ['MySQL', 'MongoDB', 'Docker', 'Ansible', 'Linux', 'VMware vSphere', 'Git'],
+  },
+  {
+    group: 'Reliability',
+    items: ['Distributed systems', 'Fault injection', 'Root-cause debugging', 'Integration automation'],
+  },
 ]
 
 export const contacts = [
   {
     label: 'Email',
-    value: 'roshan2salian1997@gmail.com',
-    href: 'mailto:roshan2salian1997@gmail.com',
+    value: 'roshansalian1997@gmail.com',
+    href: 'mailto:roshansalian1997@gmail.com',
   },
   {
     label: 'LinkedIn',
