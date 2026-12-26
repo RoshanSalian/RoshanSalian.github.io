@@ -21,7 +21,7 @@ const Hero = () => {
     const logoScale = isSmall ? 0.55 : isMobile ? 0.7 : 1
   return (
     <section className='min-h-screen w-full flex flex-col relative' id='home'>
-        <div className='w-full mx-auto flex flex-col sm:mt-36 mt-20 c-space gap-3'>
+        <div className='w-full mx-auto flex flex-col sm:mt-36 mt-24 c-space gap-3'>
             <p className='sm:text-3xl text-2xl font-medium text-white text-center font-general-sans'>Hi, I am Roshan <span className='waving-hand '>👋</span></p>
             <p className='hero_tag text-gray_gradient text-center font-general-sans'>I code when I'm not sleeping</p>
         </div>
@@ -38,10 +38,10 @@ const Hero = () => {
                         />
                     </HeroCamera>
                     <group>
-                        <GeminiLogo position={sizes.targetPosition} scale={0.85 * logoScale} />
-                        <ReactLogo position={sizes.reactLogoPosition} scale={0.3 * logoScale}/>
+                        <GeminiLogo position={sizes.targetPosition} scale={0.62 * logoScale} />
+                        <ReactLogo position={sizes.reactLogoPosition} scale={0.36 * logoScale}/>
                         <PythonLogo position={sizes.ringPosition} scale={0.78 * logoScale}/>
-                        <ClaudeLogo position={sizes.cubePosition} scale={0.9 * logoScale}/>
+                        <ClaudeLogo position={sizes.cubePosition} scale={0.72 * logoScale}/>
                     </group>
                     <ambientLight intensity={1} /> 
                     <directionalLight position={[10, 12, 10]} intensity={2.5} /> 
