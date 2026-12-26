@@ -250,10 +250,10 @@ export const navLinks = [
     return {
       deskScale: isSmall ? 0.05 : isMobile ? 0.06 : 0.065,
       deskPosition: isMobile ? [0.5, -4.5, 0] : [0.25, -5.5, 0],
-      cubePosition: isSmall ? [4, -5, 0] : isMobile ? [5, -5, 0] : isTablet ? [5, -5, 0] : [9, -5.5, 0],
-      reactLogoPosition: isSmall ? [5 , 2, 0] : isMobile ? [5, 5, 0] : isTablet ? [5, 4, 0] : [7, 2, 0],
-      ringPosition: isSmall ? [-5, 2, 0] : isMobile ? [5, 5, 0] : isTablet ? [-5, 5, 0] : [-7, 2, 0],
-      targetPosition: isSmall ? [-4, -5, 0] : isMobile ? [-5, -5, 0] : isTablet ? [-5, -5, 0] : [-9, -5.5, 0],
+      cubePosition: isSmall ? [2.6, -5.2, 0] : isMobile ? [4.2, -5.2, 0] : isTablet ? [5.5, -5.5, 0] : [9, -5.5, 0],
+      reactLogoPosition: isSmall ? [2.6, 2.2, 0] : isMobile ? [4.2, 2.2, 0] : isTablet ? [5.5, 2.2, 0] : [7, 2, 0],
+      ringPosition: isSmall ? [-2.6, 2.2, 0] : isMobile ? [-4.2, 2.2, 0] : isTablet ? [-5.5, 2.2, 0] : [-7, 2, 0],
+      targetPosition: isSmall ? [-2.6, -5.2, 0] : isMobile ? [-4.2, -5.2, 0] : isTablet ? [-5.5, -5.5, 0] : [-9, -5.5, 0],
     };
   };
   

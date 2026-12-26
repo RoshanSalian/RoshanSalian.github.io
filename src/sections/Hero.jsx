@@ -13,10 +13,12 @@ import HeroCamera from '../components/HeroCamera.jsx';
 import Button from '../components/Button.jsx';
 
 const Hero = () => {
+    const isSmall = useMediaQuery({ maxWidth: 440 })
     const isMobile = useMediaQuery({ maxWidth: 768 })
     const isTablet = useMediaQuery({ maxWidth: 1024 })
 
-    const sizes = calculateSizes(isMobile, isTablet) 
+    const sizes = calculateSizes(isSmall, isMobile, isTablet) 
+    const logoScale = isSmall ? 0.55 : isMobile ? 0.7 : 1
   return (
     <section className='min-h-screen w-full flex flex-col relative' id='home'>
         <div className='w-full mx-auto flex flex-col sm:mt-36 mt-20 c-space gap-3'>
@@ -36,10 +38,10 @@ const Hero = () => {
                         />
                     </HeroCamera>
                     <group>
-                        <GeminiLogo position={sizes.targetPosition} />
-                        <ReactLogo position={sizes.reactLogoPosition}/>
-                        <PythonLogo position={sizes.ringPosition}/>
-                        <ClaudeLogo position={sizes.cubePosition}/>
+                        <GeminiLogo position={sizes.targetPosition} scale={0.85 * logoScale} />
+                        <ReactLogo position={sizes.reactLogoPosition} scale={0.3 * logoScale}/>
+                        <PythonLogo position={sizes.ringPosition} scale={0.78 * logoScale}/>
+                        <ClaudeLogo position={sizes.cubePosition} scale={0.9 * logoScale}/>
                     </group>
                     <ambientLight intensity={1} /> 
                     <directionalLight position={[10, 12, 10]} intensity={2.5} /> 

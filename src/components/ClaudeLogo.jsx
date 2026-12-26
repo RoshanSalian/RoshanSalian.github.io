@@ -37,7 +37,7 @@ const ClaudeLogo = (props) => {
 
   return (
     <Float floatIntensity={1} speed={2} rotationIntensity={0.35}>
-      <group {...props} ref={logoRef} scale={0.9}>
+      <group {...props} ref={logoRef} scale={props.scale ?? 0.9}>
         {blocks.map(({ pos, size, color }, i) => (
           <mesh key={i} position={pos}>
             <boxGeometry args={size} />
