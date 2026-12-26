@@ -8,20 +8,21 @@ const GeminiLogo = (props) => {
 
   const { geometry, texture } = useMemo(() => {
     const shape = new THREE.Shape()
-    const r = 1.6
+    const r = 1.5
+    const c = 0.22
     shape.moveTo(0, r)
-    shape.quadraticCurveTo(0, 0, r, 0)
-    shape.quadraticCurveTo(0, 0, 0, -r)
-    shape.quadraticCurveTo(0, 0, -r, 0)
-    shape.quadraticCurveTo(0, 0, 0, r)
+    shape.bezierCurveTo(c, c, c, c, r, 0)
+    shape.bezierCurveTo(c, -c, c, -c, 0, -r)
+    shape.bezierCurveTo(-c, -c, -c, -c, -r, 0)
+    shape.bezierCurveTo(-c, c, -c, c, 0, r)
 
     const extrudeGeometry = new THREE.ExtrudeGeometry(shape, {
-      depth: 0.28,
+      depth: 0.24,
       bevelEnabled: true,
       bevelThickness: 0.14,
       bevelSize: 0.1,
-      bevelSegments: 8,
-      curveSegments: 32,
+      bevelSegments: 10,
+      curveSegments: 36,
     })
     extrudeGeometry.center()
     extrudeGeometry.computeBoundingBox()
@@ -35,16 +36,27 @@ const GeminiLogo = (props) => {
     }
     uv.needsUpdate = true
 
+    // Updated 4-color Google Gemini sparkle gradient
     const canvas = document.createElement('canvas')
-    canvas.width = 256
-    canvas.height = 256
+    canvas.width = 512
+    canvas.height = 512
     const ctx = canvas.getContext('2d')
-    const grad = ctx.createLinearGradient(0, 0, 256, 256)
-    grad.addColorStop(0, '#4285F4')
-    grad.addColorStop(0.5, '#9B72CB')
-    grad.addColorStop(1, '#D96570')
-    ctx.fillStyle = grad
-    ctx.fillRect(0, 0, 256, 256)
+
+    ctx.fillStyle = '#4285F4'
+    ctx.fillRect(0, 0, 512, 512)
+
+    const drawSpot = (x, y, radius, color) => {
+      const g = ctx.createRadialGradient(x, y, 10, x, y, radius)
+      g.addColorStop(0, color)
+      g.addColorStop(1, 'rgba(66, 133, 244, 0)')
+      ctx.fillStyle = g
+      ctx.fillRect(0, 0, 512, 512)
+    }
+
+    drawSpot(256, 20, 320, '#34A853')
+    drawSpot(100, 390, 310, '#FBBC05')
+    drawSpot(420, 140, 300, '#EA4335')
+    drawSpot(410, 410, 340, '#4285F4')
 
     const canvasTexture = new THREE.CanvasTexture(canvas)
     canvasTexture.colorSpace = THREE.SRGBColorSpace
@@ -54,21 +66,21 @@ const GeminiLogo = (props) => {
 
   useFrame((state, delta) => {
     if (logoRef.current) {
-      logoRef.current.rotation.y += delta * 0.6
-      logoRef.current.rotation.z = Math.sin(state.clock.elapsedTime * 1.2) * 0.1
+      logoRef.current.rotation.y += delta * 0.55
+      logoRef.current.rotation.z = Math.sin(state.clock.elapsedTime * 1.1) * 0.08
     }
   })
 
   return (
-    <Float floatIntensity={1} speed={2} rotationIntensity={0.4}>
-      <group {...props} ref={logoRef} scale={1.15}>
+    <Float floatIntensity={1} speed={2} rotationIntensity={0.35}>
+      <group {...props} ref={logoRef} scale={0.78}>
         <mesh geometry={geometry}>
           <meshStandardMaterial
             map={texture}
             emissive="#4285F4"
-            emissiveIntensity={0.18}
-            roughness={0.25}
-            metalness={0.25}
+            emissiveIntensity={0.14}
+            roughness={0.22}
+            metalness={0.2}
           />
         </mesh>
       </group>

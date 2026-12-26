@@ -2,45 +2,50 @@ import React, { useRef } from 'react'
 import { Float } from '@react-three/drei'
 import { useFrame } from '@react-three/fiber'
 
-const RAYS = [
-  { angle: 0, length: 1.5, width: 0.24 },
-  { angle: 0.52, length: 1.28, width: 0.2 },
-  { angle: 1.05, length: 1.48, width: 0.23 },
-  { angle: 1.57, length: 1.22, width: 0.2 },
-  { angle: 2.09, length: 1.52, width: 0.24 },
-  { angle: 2.62, length: 1.32, width: 0.21 },
-  { angle: 3.14, length: 1.48, width: 0.23 },
-  { angle: 3.67, length: 1.26, width: 0.2 },
-  { angle: 4.19, length: 1.52, width: 0.24 },
-  { angle: 4.71, length: 1.24, width: 0.2 },
-  { angle: 5.24, length: 1.46, width: 0.23 },
-  { angle: 5.76, length: 1.3, width: 0.21 },
-]
-
+// Voxel-style Claude Code mascot ("Clawd")
 const ClaudeLogo = (props) => {
   const logoRef = useRef()
+  const p = 0.24
+  const depth = 0.55
+  const orange = '#D97757'
+  const dark = '#1A1A1A'
 
-  useFrame((_, delta) => {
+  const blocks = [
+    // Main head/body (9 wide x 5 tall)
+    { pos: [0, 0.5 * p, 0], size: [9 * p, 5 * p, depth], color: orange },
+    // Side arms (1 wide x 1 tall sticking out each side)
+    { pos: [-5 * p, -0.5 * p, 0], size: [1.1 * p, 1.3 * p, depth], color: orange },
+    { pos: [5 * p, -0.5 * p, 0], size: [1.1 * p, 1.3 * p, depth], color: orange },
+    // 4 legs
+    { pos: [-3.5 * p, -2.6 * p, 0], size: [1.1 * p, 1.4 * p, depth * 0.85], color: orange },
+    { pos: [-1.8 * p, -2.6 * p, 0], size: [1.1 * p, 1.4 * p, depth * 0.85], color: orange },
+    { pos: [1.8 * p, -2.6 * p, 0], size: [1.1 * p, 1.4 * p, depth * 0.85], color: orange },
+    { pos: [3.5 * p, -2.6 * p, 0], size: [1.1 * p, 1.4 * p, depth * 0.85], color: orange },
+    // Eyes (front)
+    { pos: [-2.1 * p, 0.85 * p, depth / 2 + 0.015], size: [0.95 * p, 1.2 * p, 0.04], color: dark },
+    { pos: [2.1 * p, 0.85 * p, depth / 2 + 0.015], size: [0.95 * p, 1.2 * p, 0.04], color: dark },
+    // Eyes (back)
+    { pos: [-2.1 * p, 0.85 * p, -(depth / 2 + 0.015)], size: [0.95 * p, 1.2 * p, 0.04], color: dark },
+    { pos: [2.1 * p, 0.85 * p, -(depth / 2 + 0.015)], size: [0.95 * p, 1.2 * p, 0.04], color: dark },
+  ]
+
+  useFrame((state) => {
     if (logoRef.current) {
-      logoRef.current.rotation.z -= delta * 0.25
+      logoRef.current.rotation.y = Math.sin(state.clock.elapsedTime * 0.9) * 0.35
     }
   })
 
   return (
-    <Float floatIntensity={1} speed={2} rotationIntensity={0.4}>
-      <group {...props} ref={logoRef} scale={0.75}>
-        <mesh rotation={[Math.PI / 2, 0, 0]}>
-          <cylinderGeometry args={[0.38, 0.38, 0.22, 24]} />
-          <meshStandardMaterial color="#D97757" roughness={0.35} metalness={0.1} />
-        </mesh>
-        {RAYS.map(({ angle, length, width }, i) => (
-          <mesh
-            key={i}
-            position={[Math.cos(angle) * (length / 2), Math.sin(angle) * (length / 2), 0]}
-            rotation={[0, 0, angle - Math.PI / 2]}
-          >
-            <capsuleGeometry args={[width / 2, length - width, 6, 12]} />
-            <meshStandardMaterial color="#D97757" roughness={0.35} metalness={0.1} />
+    <Float floatIntensity={1} speed={2} rotationIntensity={0.35}>
+      <group {...props} ref={logoRef} scale={0.9}>
+        {blocks.map(({ pos, size, color }, i) => (
+          <mesh key={i} position={pos}>
+            <boxGeometry args={size} />
+            <meshStandardMaterial
+              color={color}
+              roughness={color === orange ? 0.38 : 0.6}
+              metalness={color === orange ? 0.08 : 0.05}
+            />
           </mesh>
         ))}
       </group>
