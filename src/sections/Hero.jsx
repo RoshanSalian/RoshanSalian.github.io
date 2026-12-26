@@ -5,7 +5,7 @@ import { Canvas } from '@react-three/fiber'
 import { PerspectiveCamera } from '@react-three/drei';
 import { useMediaQuery } from 'react-responsive';
 import { calculateSizes } from '../constants';
-import Target from '../components/Target.jsx';
+import GeminiLogo from '../components/GeminiLogo.jsx';
 import ReactLogo from '../components/ReactLogo.jsx';
 import PythonLogo from '../components/PythonLogo.jsx';
 import ClaudeLogo from '../components/ClaudeLogo.jsx';
@@ -36,7 +36,7 @@ const Hero = () => {
                         />
                     </HeroCamera>
                     <group>
-                        <Target position={sizes.targetPosition} />
+                        <GeminiLogo position={sizes.targetPosition} />
                         <ReactLogo position={sizes.reactLogoPosition}/>
                         <PythonLogo position={sizes.ringPosition}/>
                         <ClaudeLogo position={sizes.cubePosition}/>
