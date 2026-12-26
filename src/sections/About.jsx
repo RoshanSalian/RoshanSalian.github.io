@@ -6,6 +6,33 @@ import Button from '../components/Button'
  const About = () => {
     const [isCopiedMobile, setIsCopiedMobile] = React.useState(false)
     const [isCopiedEmail, setIsCopiedEmail] = React.useState(false)
+    const [showMumbaiPin, setShowMumbaiPin] = React.useState(false)
+    const globeRef = React.useRef(null)
+
+    const MUMBAI = { lat: 19.076, lng: 72.8777 }
+
+    const handleGlobeReady = () => {
+        const globe = globeRef.current
+        if (!globe) return
+
+        const controls = globe.controls()
+        controls.autoRotate = true
+        controls.autoRotateSpeed = 6
+        controls.enableZoom = false
+
+        // Start on the far side of the Earth so the spin is clearly visible
+        globe.pointOfView({ lat: 15, lng: -110, altitude: 2.4 }, 0)
+
+        setTimeout(() => {
+            if (!globeRef.current) return
+            controls.autoRotate = false
+            globeRef.current.pointOfView({ lat: MUMBAI.lat, lng: MUMBAI.lng, altitude: 1.6 }, 1800)
+        }, 2200)
+
+        setTimeout(() => {
+            setShowMumbaiPin(true)
+        }, 4000)
+    }
 
     const handleCopy = (data) => {
         navigator.clipboard.writeText(data).then(() => {
@@ -70,8 +97,10 @@ import Button from '../components/Button'
 
             <div className='col-span-1 xl:row-span-4'>
                 <div className='grid-container'>
-                    <div className='rounded-3xl w-full sm:h-[326px] h-fit flex justify-center item-center'>
+                    <div className='rounded-3xl w-full sm:h-[326px] h-fit flex justify-center items-center'>
                         <Globe
+                            ref={globeRef}
+                            onGlobeReady={handleGlobeReady}
                             height={326}
                             width={326}
                             backgroundColor='rgba(0,0,0,0)'
@@ -80,13 +109,34 @@ import Button from '../components/Button'
                             showGraticules
                             globeImageUrl="//unpkg.com/three-globe/example/img/earth-day.jpg"
                             bumpImageUrl="//unpkg.com/three-globe/example/img/earth-topology.png"
-                            labelsData={[{
-                                lat: 19, 
-                                lng: 72,
-                                text: "I'm here",
+                            pointsData={showMumbaiPin ? [{
+                                lat: MUMBAI.lat,
+                                lng: MUMBAI.lng,
+                                size: 0.45,
+                                color: '#ef4444'
+                            }] : []}
+                            pointAltitude={0.18}
+                            pointRadius={0.85}
+                            pointColor="color"
+                            ringsData={showMumbaiPin ? [{
+                                lat: MUMBAI.lat,
+                                lng: MUMBAI.lng
+                            }] : []}
+                            ringColor={() => '#ef4444'}
+                            ringMaxRadius={8}
+                            ringPropagationSpeed={3}
+                            ringRepeatPeriod={900}
+                            labelsData={showMumbaiPin ? [{
+                                lat: MUMBAI.lat,
+                                lng: MUMBAI.lng,
+                                text: "Mumbai",
                                 color: 'white',
-                                size: 50
-                            }]}
+                                size: 1.6
+                            }] : []}
+                            labelSize={1.6}
+                            labelDotRadius={0.6}
+                            labelColor={() => '#ffffff'}
+                            labelAltitude={0.02}
                         />
                     </div>
                     <div>
