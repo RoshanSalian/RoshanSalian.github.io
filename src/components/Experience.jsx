@@ -12,7 +12,7 @@ const Experience = () => (
             <p className="text-sm text-slate-600">{dates}</p>
           </div>
           <p className="text-slate-700">{role}</p>
-          <ul className="mt-3 list-disc space-y-1.5 pl-4 leading-relaxed text-slate-700 marker:text-slate-400">
+          <ul className="mt-3 list-disc space-y-0.5 pl-4 leading-normal text-slate-700 marker:text-slate-400">
             {points.map((point) => (
               <li key={point}>{point}</li>
             ))}

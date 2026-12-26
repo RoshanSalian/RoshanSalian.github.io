@@ -17,12 +17,12 @@ const openEmail = (event) => {
 const Contact = () => (
   <Section title="Contact">
     <div className="grid gap-4 sm:grid-cols-2">
-      <div className={card}>
+      <div className={`${card} flex flex-col`}>
         <h3 className="px-5 pb-3 pt-5 font-semibold text-slate-900">Get in touch</h3>
-        <ul>
+        <ul className="flex grow flex-col">
           {contacts.map(({ label, value, href }) => (
-            <li key={label} className="border-t border-slate-200">
-              <a href={href} className="group flex items-center justify-between gap-3 px-5 py-3">
+            <li key={label} className="grow border-t border-slate-200">
+              <a href={href} className="group flex h-full items-center justify-between gap-3 px-5 py-3">
                 <span className="min-w-0">
                   <span className="block text-sm text-slate-600">{label}</span>
                   <span className="block break-words font-medium text-slate-900 group-hover:text-blue-700">

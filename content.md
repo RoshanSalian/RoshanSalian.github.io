@@ -16,7 +16,7 @@ The page reads `src/content.js`, so update that file when you change this one.
 
 ## Tech stack
 
-- Logos: Python, C++, Flask, MySQL, MongoDB, Docker, Linux
+- Logos: Python, C++, Flask, MySQL, MongoDB, Docker, Linux, Git, Postman, Claude Code
 
 ## Experience
 

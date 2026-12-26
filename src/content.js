@@ -12,15 +12,18 @@ export const profile = {
   resume: '/Roshan-Salian-Resume.pdf',
 }
 
-// Logos are in public/tech, from devicon (MIT licence)
+// Logos are in public/tech, from Simple Icons (CC0) and devicon (MIT)
 export const tech = [
   { name: 'Python', logo: 'python.svg' },
   { name: 'C++', logo: 'cplusplus.svg' },
   { name: 'Flask', logo: 'flask.svg' },
   { name: 'MySQL', logo: 'mysql.svg' },
   { name: 'MongoDB', logo: 'mongodb.svg' },
-  { name: 'Docker', logo: 'docker.svg' },
-  { name: 'Linux', logo: 'linux.png' },
+  { name: 'Docker', logo: 'docker.png' },
+  { name: 'Linux', logo: 'linux.svg' },
+  { name: 'Git', logo: 'git.svg' },
+  { name: 'Postman', logo: 'postman.svg' },
+  { name: 'Claude Code', logo: 'claude-code.svg' },
 ]
 
 export const experience = [
