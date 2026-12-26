@@ -1,16 +1,20 @@
-import { skills } from '../content'
+import { practices, tech } from '../content'
 import Section from './Section'
 
 const Skills = () => (
-  <Section title="Skills">
-    <dl className="space-y-4">
-      {skills.map(({ group, items }) => (
-        <div key={group} className="sm:flex sm:gap-6">
-          <dt className="font-medium text-slate-900 sm:w-36 sm:shrink-0">{group}</dt>
-          <dd className="leading-relaxed text-slate-700">{items.join(', ')}</dd>
-        </div>
+  <Section title="Tech stack" id="skills">
+    <ul className="grid grid-cols-4 gap-y-6 sm:grid-cols-8">
+      {tech.map(({ name, logo }) => (
+        <li key={name} className="flex flex-col items-center gap-2 text-center">
+          <img src={`/tech/${logo}`} alt="" width="36" height="36" className="h-9 w-9 object-contain" />
+          <span className="text-xs text-slate-600">{name}</span>
+        </li>
       ))}
-    </dl>
+    </ul>
+    <p className="mt-8 leading-relaxed text-slate-700">
+      <span className="font-medium text-slate-900">Also: </span>
+      {practices.join(', ')}
+    </p>
   </Section>
 )
 

@@ -47,15 +47,21 @@ The page reads `src/content.js`, so update that file when you change this one.
 - Tech: C++, NS-3
 - Source: none yet
 
-## Skills
+## Tech stack
 
-- Languages: Python, C++, JavaScript, TypeScript, Shell scripting
-- Backend and web: REST APIs, Microservices, Node.js, Flask, React, Next.js
-- Data and infra: MySQL, MongoDB, Docker, Ansible, Linux, VMware vSphere, Git
-- Reliability: Distributed systems, Fault injection, Root-cause debugging, Integration automation
+- With logos: Python, C++, JavaScript, TypeScript, Shell, Node.js, Flask, React,
+  Next.js, MySQL, MongoDB, Docker, Ansible, Linux, vSphere, Git
+- Also: REST APIs, Microservices, Distributed systems, Fault injection,
+  Root-cause debugging, Integration automation
 
 ## Contact
 
 - Email: roshansalian1997@gmail.com
 - LinkedIn: https://www.linkedin.com/in/roshanrameshsalian
 - GitHub: https://github.com/RoshanSalian
+- X: https://x.com/roshansalian97
+
+## Footer
+
+- Quote: "Program testing can be used to show the presence of bugs, but never to
+  show their absence!" (Edsger W. Dijkstra)

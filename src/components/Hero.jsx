@@ -1,4 +1,5 @@
 import { profile } from '../content'
+import SocialLinks from './SocialLinks'
 
 const button = 'inline-flex min-h-11 items-center justify-center rounded-md px-5 font-medium'
 
@@ -27,6 +28,9 @@ const Hero = () => (
       >
         View GitHub
       </a>
+    </div>
+    <div className="mt-5">
+      <SocialLinks />
     </div>
   </section>
 )

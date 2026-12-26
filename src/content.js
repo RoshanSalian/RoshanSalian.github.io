@@ -8,6 +8,7 @@ export const profile = {
   location: 'Bengaluru, India',
   bio: 'I build Python test automation for disaster recovery at Nutanix, and full-stack projects with React and Next.js outside work. M.Tech in Computer Science from NITK Surathkal (2021).',
   github,
+  email: 'roshansalian1997@gmail.com',
   resume: '/Roshan-Salian-Resume.pdf',
 }
 
@@ -51,32 +52,43 @@ export const projects = [
   },
 ]
 
-export const skills = [
-  { group: 'Languages', items: ['Python', 'C++', 'JavaScript', 'TypeScript', 'Shell scripting'] },
-  {
-    group: 'Backend and web',
-    items: ['REST APIs', 'Microservices', 'Node.js', 'Flask', 'React', 'Next.js'],
-  },
-  {
-    group: 'Data and infra',
-    items: ['MySQL', 'MongoDB', 'Docker', 'Ansible', 'Linux', 'VMware vSphere', 'Git'],
-  },
-  {
-    group: 'Reliability',
-    items: ['Distributed systems', 'Fault injection', 'Root-cause debugging', 'Integration automation'],
-  },
+// Logos are in public/tech, from devicon (MIT licence)
+export const tech = [
+  { name: 'Python', logo: 'python.svg' },
+  { name: 'C++', logo: 'cplusplus.svg' },
+  { name: 'JavaScript', logo: 'javascript.svg' },
+  { name: 'TypeScript', logo: 'typescript.svg' },
+  { name: 'Shell', logo: 'bash.svg' },
+  { name: 'Node.js', logo: 'nodejs.svg' },
+  { name: 'Flask', logo: 'flask.svg' },
+  { name: 'React', logo: 'react.svg' },
+  { name: 'Next.js', logo: 'nextjs.svg' },
+  { name: 'MySQL', logo: 'mysql.svg' },
+  { name: 'MongoDB', logo: 'mongodb.svg' },
+  { name: 'Docker', logo: 'docker.svg' },
+  { name: 'Ansible', logo: 'ansible.svg' },
+  { name: 'Linux', logo: 'linux.png' },
+  { name: 'vSphere', logo: 'vsphere.svg' },
+  { name: 'Git', logo: 'git.svg' },
+]
+
+export const practices = [
+  'REST APIs',
+  'Microservices',
+  'Distributed systems',
+  'Fault injection',
+  'Root-cause debugging',
+  'Integration automation',
 ]
 
 export const contacts = [
-  {
-    label: 'Email',
-    value: 'roshansalian1997@gmail.com',
-    href: 'mailto:roshansalian1997@gmail.com',
-  },
-  {
-    label: 'LinkedIn',
-    value: 'roshanrameshsalian',
-    href: 'https://www.linkedin.com/in/roshanrameshsalian',
-  },
+  { label: 'Email', value: profile.email, href: `mailto:${profile.email}` },
+  { label: 'LinkedIn', value: 'roshanrameshsalian', href: 'https://www.linkedin.com/in/roshanrameshsalian' },
   { label: 'GitHub', value: 'RoshanSalian', href: github },
+  { label: 'X', value: '@roshansalian97', href: 'https://x.com/roshansalian97' },
 ]
+
+export const quote = {
+  text: 'Program testing can be used to show the presence of bugs, but never to show their absence!',
+  author: 'Edsger W. Dijkstra',
+}
