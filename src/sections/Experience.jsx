@@ -30,8 +30,8 @@ const Experience = () => {
                         {workExperiences.map(({id, name, pos, icon, duration, title, animation}) => (
                             <div key={id} className='work-content_container group'
                                 onClick={() => setAnimationName(animation.toLowerCase())}
-                                onPointerOver={()=>{() => setAnimationName(animation.toLowerCase())}}
-                                onPointerOut={()=>{() => setAnimationName('idle')}}
+                                onPointerOver={() => setAnimationName(animation.toLowerCase())}
+                                onPointerOut={() => setAnimationName('idle')}
                             >
                                 <div className='flex flex-col h-full justify-start items-center py-2'>
                                     <div className='work-content_logo'>
@@ -39,7 +39,7 @@ const Experience = () => {
                                     </div>
                                     <div className='work-content_bar'/>
                                 </div>
-                                <div className='sm:pd-5 px-2.5 py-5'>
+                                <div className='sm:p-5 px-2.5 py-5'>
                                     <p className='font-bold text-white-800'>{name}</p>
                                     <div className='flex justify-between'>
                                         <p className='text-sm mb-5'>{pos}</p>

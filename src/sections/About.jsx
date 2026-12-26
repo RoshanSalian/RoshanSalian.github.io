@@ -1,7 +1,6 @@
 import React, { useEffect } from 'react'
 import Globe from 'react-globe.gl'
 import Button from '../components/Button'
-import { Pass } from 'three/examples/jsm/postprocessing/Pass.js'
 
  
  const About = () => {

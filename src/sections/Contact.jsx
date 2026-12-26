@@ -19,11 +19,15 @@ const Contact = () => {
         setLoading(true);
 
         // sending logic comes here from emailjs
-
-        setForm({})
+        setLoading(false);
+        setForm({
+            name: '',
+            email: '',
+            message: ''
+        });
     }
   return (
-    <section className='c-space my-200'>
+    <section className='c-space my-20' id='contact'>
         <div className='relative min-h-screen flex items-center justify-center flex-col'>
             
             <img src='/assets/terminal.png' alt='terminal' className='absolute inset-0 min-h-screen ' />
@@ -33,12 +37,12 @@ const Contact = () => {
                 <form ref={formRef} onSubmit={handleSubmit} className='mt-12 flex flex-col space-y-7'>
                     <label className='space-y-3'>
                         <span className='field-label'>Full name</span>
-                        <input type='text' name='name' value={form.name} onChange={handleChange} required className='field-input' placeholder='Pranav Salian' />
+                        <input type='text' name='name' value={form.name} onChange={handleChange} required className='field-input' placeholder='John Doe' />
                     </label>
 
                     <label className='space-y-3'>
                         <span className='field-label'>Email</span>
-                        <input type='text' name='email' value={form.email} onChange={handleChange} required className='field-input' placeholder='salianpranav2005@gmail.com' />
+                        <input type='email' name='email' value={form.email} onChange={handleChange} required className='field-input' placeholder='you@example.com' />
                     </label>
 
                     <label className='space-y-3'>

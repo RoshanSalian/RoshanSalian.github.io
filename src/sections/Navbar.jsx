@@ -1,12 +1,12 @@
 import React from 'react'
 import  { navLinks } from '../constants/index.js';
 
-const NavItems = () => {
+const NavItems = ({ onClick = () => {} }) => {
     return (
         <ul className='nav-ul'>
             {navLinks.map((item) => (
                 <li key={item.id} className='nav-li'>
-                    <a href={item.href} className='nav-li_a' onClick={()=> {}}>{item.name}</a>
+                    <a href={item.href} className='nav-li_a' onClick={onClick}>{item.name}</a>
                 </li>
             ))}
         </ul>
@@ -38,7 +38,7 @@ const Navbar = () => {
          
          <div className={`nav-sidebar ${isOpen ? 'max-h-screen' : 'max-h-0'}`}>
             <nav className='p-5'>
-                <NavItems />
+                <NavItems onClick={() => setIsOpen(false)} />
             </nav>
          </div>
     </header>

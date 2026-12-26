@@ -22,9 +22,9 @@ const Projects = () => {
         })
     }
   return (
-    <section className='c-space my-20'>
+    <section className='c-space my-20' id='work'>
         <p className='head-text'>My Work</p>
-        <div className='grid lg:grid-cols-1 md:grid-cols-2 mt-12 gap-5 w-full'>
+        <div className='grid lg:grid-cols-2 grid-cols-1 mt-12 gap-5 w-full'>
             <div className='flex flex-col gap-5 relative sm:p-10 py-10 px-5 shadow-2xl shadow-black-200'>
                 <div className='absolute top-0 right-0'>
                     <img src={currentProject.spotlight} alt='spotlight' className='w-full h-96 object-cover rounded-xl' />
@@ -33,7 +33,7 @@ const Projects = () => {
                     <img src={currentProject.logo} alt='logo' className='w-10 h-10 shadow-sm' /> 
                 </div>
                 <div className='flex flex-col gap-5 text-white-600 my-5'>
-                    <p className='text-white text-2xl font-semibold aniamtedText'>{currentProject.title }</p>
+                    <p className='text-white text-2xl font-semibold animatedText'>{currentProject.title }</p>
                     <p className='animatedText'>{currentProject.desc}</p>
                     <p className='animatedText'>{currentProject.subdesc}</p>
                 </div>
@@ -46,7 +46,7 @@ const Projects = () => {
                         ))}    
                     </div>
                     <a className='flex items-center gap-2 cursor-pointer text-white-600' href={currentProject.href} target='_blank' rel='noreferrer'>
-                        <p>"Check live site"</p>
+                        <p>Check live site</p>
                         <img src='/assets/arrow-up.png' alt="arrow" className='w-3 h-3' />
                     </a>
                 </div>
