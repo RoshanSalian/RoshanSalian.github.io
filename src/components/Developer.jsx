@@ -8,17 +8,19 @@ import { useGLTF, useAnimations, useFBX } from '@react-three/drei'
 const Developer = ({animationName = 'idle', ...props}) => {
   const group = useRef()
   const { nodes, materials } = useGLTF('/models/human/avatarRos.glb')
-  const {animations: idleAnimations} = useFBX('/models/animations/idle.fbx ');
-  const {animations: saluteAnimations} = useFBX('/models/animations/salute.fbx ');
-  const {animations: victoryAnimations} = useFBX('/models/animations/victory.fbx ');
+  const {animations: idleAnimations} = useFBX('/models/animations/idle.fbx');
+  const {animations: saluteAnimations} = useFBX('/models/animations/salute.fbx');
+  const {animations: victoryAnimations} = useFBX('/models/animations/victory.fbx');
   idleAnimations[0].name = 'idle';
   saluteAnimations[0].name = 'salute';
   victoryAnimations[0].name = 'victory';
   const {actions} = useAnimations([idleAnimations[0], saluteAnimations[0], victoryAnimations[0]], group);
   useEffect(() => {
-    actions[animationName].reset().fadeIn(0.5).play()
-    return () => actions[animationName].fadeOut(0.5)
-  }, [animationName])
+    const action = actions[animationName];
+    if (!action) return;
+    action.reset().fadeIn(0.5).play();
+    return () => action.fadeOut(0.5);
+  }, [animationName, actions])
   return (
     <group {...props} dispose={null} ref={group}>
       <primitive object={nodes.Hips} />
@@ -83,6 +85,6 @@ const Developer = ({animationName = 'idle', ...props}) => {
   )
 }
 
-useGLTF.preload('/models/human/avatarRos.glb ')
+useGLTF.preload('/models/human/avatarRos.glb')
 
 export default Developer;
