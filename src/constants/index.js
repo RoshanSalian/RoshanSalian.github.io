@@ -265,7 +265,7 @@ export const navLinks = [
       duration: '2024 - Present',
       title: "At Nutanix, I am part of the data recovery team, and my role involes developing and maintaining automation frameworks for API testing. In addition, I work on testing and resolving of bugs raised by internal teams on the data recovery product.",
       icon: '/assets/nutanix.svg',
-      animation: 'victory',
+      animation: 'clapping',
     },
     {
       id: 2,

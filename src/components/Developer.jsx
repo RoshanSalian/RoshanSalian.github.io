@@ -11,10 +11,12 @@ const Developer = ({animationName = 'idle', ...props}) => {
   const {animations: idleAnimations} = useFBX('/models/animations/idle.fbx');
   const {animations: saluteAnimations} = useFBX('/models/animations/salute.fbx');
   const {animations: victoryAnimations} = useFBX('/models/animations/victory.fbx');
+  const {animations: clappingAnimations} = useFBX('/models/animations/clapping.fbx');
   idleAnimations[0].name = 'idle';
   saluteAnimations[0].name = 'salute';
   victoryAnimations[0].name = 'victory';
-  const {actions} = useAnimations([idleAnimations[0], saluteAnimations[0], victoryAnimations[0]], group);
+  clappingAnimations[0].name = 'clapping';
+  const {actions} = useAnimations([idleAnimations[0], saluteAnimations[0], victoryAnimations[0], clappingAnimations[0]], group);
   useEffect(() => {
     const action = actions[animationName];
     if (!action) return;
