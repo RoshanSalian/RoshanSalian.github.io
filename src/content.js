@@ -4,8 +4,9 @@ const github = 'https://github.com/RoshanSalian'
 
 export const profile = {
   name: 'Roshan Salian',
-  role: 'Member of Technical Staff 3 at Nutanix',
+  role: 'Software Engineer',
   location: 'Bengaluru, India',
+  company: 'Nutanix',
   bio: 'Software engineer focused on backend and distributed systems. At Nutanix, I build Python tooling for disaster recovery services. M.Tech in CSE, NITK.',
   github,
   email: 'roshansalian1997@gmail.com',

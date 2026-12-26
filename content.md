@@ -7,8 +7,9 @@ The page reads `src/content.js`, so update that file when you change this one.
 ## Hero
 
 - Name: Roshan Salian
-- Role: Member of Technical Staff 3 at Nutanix
+- Role: Software Engineer
 - Location: Bengaluru, India
+- Currently working: Nutanix
 - Bio: Software engineer focused on backend and distributed systems. At Nutanix,
   I build Python tooling for disaster recovery services. M.Tech in CSE, NITK.
 - Resume: public/Roshan-Salian-Resume.pdf
