@@ -30,7 +30,7 @@ export const tech = [
 export const experience = [
   {
     org: 'Nutanix',
-    role: 'Member of Technical Staff 3, Disaster Recovery',
+    role: 'Member of Technical Staff 3 · Disaster Recovery team',
     dates: 'Jan 2024 – Present',
     points: [
       'Built a Python tool that automates bug reproduction, from multi-node setup to log capture.',
@@ -41,7 +41,7 @@ export const experience = [
   },
   {
     org: 'Dell Technologies',
-    role: 'Software Engineer 2',
+    role: 'Software Engineer 2 · Hypervisor Engineering team',
     dates: 'Aug 2021 – Jan 2024',
     points: [
       'Built a Python automation framework that validates VMware vSphere Hypervisor configurations on Dell servers.',

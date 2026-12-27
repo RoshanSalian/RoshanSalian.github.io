@@ -21,14 +21,14 @@ The page reads `src/content.js`, so update that file when you change this one.
 
 ## Experience
 
-### Nutanix, Member of Technical Staff 3, Disaster Recovery (Jan 2024 - Present)
+### Nutanix, Member of Technical Staff 3 · Disaster Recovery team (Jan 2024 - Present)
 
 - Built a Python tool that automates bug reproduction, from multi-node setup to log capture.
 - Built fault-injection harnesses to check distributed services during an architecture migration.
 - Fixed a regression that had been stuck at a 0% pass rate for 2 years.
 - Wrote 50+ Python integration scenarios for the Disaster Recovery API migration from v3 to v4.
 
-### Dell Technologies, Software Engineer 2 (Aug 2021 - Jan 2024)
+### Dell Technologies, Software Engineer 2 · Hypervisor Engineering team (Aug 2021 - Jan 2024)
 
 - Built a Python automation framework that validates VMware vSphere Hypervisor configurations on Dell servers.
 - Automated custom OS image creation with Ansible and Docker, cutting manual build time by 50%+.
